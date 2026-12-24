@@ -32,6 +32,8 @@ def detect_service(chunk: str) -> str:
     if any(k in c for k in ["box 4g", "box 5g", "internet mobile", "vsat",
                             "satellite", "liaison louée internet"]):
         return "internet_mobile"
+    if "mbps" in c and any(k in c for k in ["fixes nationaux", "vers les fixes"]):
+        return "internet_fixe"
     if any(k in c for k in ["fibre", "adsl", "infini", "forfaitfix",
                             "business box fixe", "business box fixe+",
                             "business box 4g", "business box 4g+",
