@@ -1,0 +1,17 @@
+# Interface
+streamlit
+
+# RAG
+langchain-core
+langchain-chroma
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+
+# Base vectorielle et embeddings
+chromadb
+sentence-transformers
+
+# PDF et configuration
+pymupdf4llm
+python-dotenv
